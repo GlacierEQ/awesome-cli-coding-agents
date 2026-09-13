@@ -522,3 +522,82 @@ PRs welcome! To add an entry, please ensure it meets these criteria:
 **Optional:** provider tag `[Company]`, license, or a "why it's interesting" note (diffs, LSP, sandboxing, multi-agent, MCP/skills, etc).
 
 Entries are sorted by GitHub stars within each section. Place your entry in the correct position.
+
+### Machine–Mesh Protocol Manifest
+
+<!-- glacier-eq-protocol:start -->
+```yaml
+{
+  "schema": "glacier-eq.readme.machine-mesh/v1",
+  "repository": {
+    "id": "GlacierEQ/awesome-cli-coding-agents",
+    "url": "https://github.com/GlacierEQ/awesome-cli-coding-agents",
+    "readme_contract": "estate-machine-v1",
+    "default_branch": "main"
+  },
+  "machine": {
+    "repository_kind": "fork-or-derived-source",
+    "public_api": "inspect-declared-entrypoints",
+    "protocol_files": [],
+    "entrypoints": [
+      {
+        "kind": "script-area",
+        "path": "scripts",
+        "policy": "inspect-before-use"
+      }
+    ]
+  },
+  "presentation": {
+    "architecture": [
+      "recruiter",
+      "master",
+      "machine",
+      "mesh"
+    ],
+    "authority": {
+      "capability": "stone-psysoc-x",
+      "repository": "GlacierEQ/AKOS",
+      "manifest": "stones/psysoc-x/stone.json",
+      "engine": "infinity_stones/psysoc_x.py"
+    },
+    "truth_invariant": "presentation-may-change-sequence-density-tone-and-style; facts-evidence-uncertainty-provenance-dignity-and-reader-agency-may-not"
+  },
+  "license": {
+    "class": "FORK_OR_UPSTREAM_DERIVED",
+    "status": "UPSTREAM_LICENSE_DISCOVERY_REQUIRED",
+    "controlling_path": null,
+    "policy": "GlacierEQ/job-app-helix/LICENSE_POLICY.json",
+    "may_relicense_automatically": false,
+    "upstream_rights_must_be_preserved": true
+  },
+  "mesh": {
+    "primary_home": null,
+    "branch": "migration-residue",
+    "subcategory": "unresolved-primary-home",
+    "routing": [
+      {
+        "relation": "estate-map",
+        "target": "GlacierEQ/monolith",
+        "url": "https://github.com/GlacierEQ/monolith"
+      }
+    ],
+    "boundaries": [
+      "routing-does-not-transfer-source-code-evidence-deployment-or-lifecycle-authority",
+      "generated-contract-is-a-source-index-not-a-runtime-or-provider-receipt",
+      "implementation-and-provider-state-require-independent-evidence",
+      "presentation-calibration-cannot-promote-claim-or-evidence-state",
+      "license-automation-cannot-relicense-unresolved-upstream-or-third-party-rights"
+    ]
+  },
+  "provenance": {
+    "generated_by": "GlacierEQ/job-app-helix",
+    "generator_contract": "estate-machine-v1",
+    "classification_source": null,
+    "classification_evidence_path": null,
+    "classification_evidence_blob_sha": null,
+    "classification_status": null,
+    "contract_digest": "69fa3236b43988f081987de1948f519aeb855f500195c47d8d3988b5a185fa73"
+  }
+}
+```
+<!-- glacier-eq-protocol:end -->
